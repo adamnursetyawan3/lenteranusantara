@@ -1,0 +1,6 @@
+{
+  "name": "Lentera Nusantara",
+  "description": "Game edukasi petualangan kuis peta Indonesia yang menggabungkan materi Informatika: percabangan if/else, perulangan for, fungsi def, algoritma greedy, rekursif, dan pemrograman dinamis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
